@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -367,11 +366,12 @@
       <!-- Tab Navigation -->
       <nav class="tab-nav" role="tablist" aria-label="Portfolio sections">
         <button class="tab-button active" onclick="openTab(event, 'about')" role="tab" aria-selected="true" aria-controls="about">About Me</button>
-        <button class="tab-button" onclick="openTab(event, 'software')" role="tab" aria-selected="false" aria-controls="software">Software</button>
-        <button class="tab-button" onclick="openTab(event, 'data')" role="tab" aria-selected="false" aria-controls="data">Business Analysis</button>
-        <button class="tab-button" onclick="openTab(event, 'timeline')" role="tab" aria-selected="false" aria-controls="timeline">Timeline</button>
+        <button class="tab-button" onclick="openTab(event, 'software')" role="tab" aria-selected="false" aria-controls="software">Software Development</button>
+        <button class="tab-button" onclick="openTab(event, 'analytics')" role="tab" aria-selected="false" aria-controls="analytics">Analytics</button>
+        <button class="tab-button" onclick="openTab(event, 'growth')" role="tab" aria-selected="false" aria-controls="growth">Growth</button>
+        <button class="tab-button" onclick="openTab(event, 'gaming')" role="tab" aria-selected="false" aria-controls="gaming">Gaming</button>
+        <button class="tab-button" onclick="openTab(event, 'certifications')" role="tab" aria-selected="false" aria-controls="certifications">Certifications</button>
         <button class="tab-button" onclick="openTab(event, 'contact')" role="tab" aria-selected="false" aria-controls="contact">Contact</button>
-        <button class="tab-button" onclick="openTab(event, 'art')" role="tab" aria-selected="false" aria-controls="art">Art</button>
       </nav>
 
    <!-- About Me Tab -->
@@ -386,9 +386,8 @@
 
           <div class="about-section">
             <h2 style="text-align: center; margin-bottom: 20px; color: #4e5052;">About Me <img loading="lazy" src="portfolio/cat466.gif" alt="Cat Sticker"></h2>
-            <p style="text-align: center; font-weight: bold; color: #4e5052; font-size: 1.1em; background: #dfe6e0; padding: 10px; border: 2px inset white; margin-bottom: 20px;">🎓 Update: Officially Graduated from Oregon State University (June 2026) with Magna Cum Laude Honors!</p>
             
-            <p>I still remember building my first website in HTML back in 5th grade—the thrill of seeing my code come to life on screen ignited something in me. Today, I am proud to say that I have officially graduated from Oregon State University with a B.S. in Business Analytics, receiving the university's prestigious <strong>Award for Outstanding Achievement</strong>, an honor reserved for just the top 3 graduating students in the major this year.</p>
+            <p>I still remember building my first website in HTML back in 5th grade—the thrill of seeing my code come to life on screen ignited something in me. I hold a B.S. in Business Analytics from Oregon State University.</p>
             
             <p>I chose business analytics because it perfectly merges my core technical capabilities with my fascination for understanding consumer behavior and conversion metrics. I thrive at the intersection of data engineering, funnel optimization, and high-growth strategy—building backend pipelines, automating infrastructure, and translating complex mathematical data models into visual business intelligence tools.</p>
             
@@ -542,4 +541,83 @@
                 <li>Collaborated with a team of students to develop and present "BrainBytez," a cutting-edge product prototype, in a competitive academic environment</li>
                 <li>Delivered a compelling presentation to a panel of judges, effectively communicating the product's features and market potential</li>
                 <li>Conducted comprehensive financial analysis, including cost estimates and revenue projections, to support the product's viability</li>
-                <li>Strategically formulated and executed a funding request, successfully pitching to potential inve
+                <li>Strategically formulated and executed a funding request, successfully pitching to potential investors</li>
+              </ul>
+            </div>
+
+            <div class="skills-list">
+              <div class="skills-title">Skills Used:</div>
+              <div>Product Development • Market Analysis • Financial Modeling • Pitch Deck Creation • Team Collaboration • Tinkercad</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Tab -->
+      <div id="contact" class="tab-content" role="tabpanel">
+        <div class="section-container">
+          <div class="contact-grid">
+            <div class="contact-item">
+              <div class="contact-label">Email</div>
+              <a href="mailto:violette.davis@example.com?subject=Portfolio Inquiry" class="project-link" style="font-weight: bold;">violette.davis@example.com</a>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">LinkedIn</div>
+              <a href="https://www.linkedin.com/in/violette-davis/" target="_blank" rel="noopener noreferrer" class="project-link" style="font-weight: bold;">linkedin.com/in/violette-davis</a>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">GitHub</div>
+              <a href="https://github.com/shuripurin" target="_blank" rel="noopener noreferrer" class="project-link" style="font-weight: bold;">github.com/shuripurin</a>
+            </div>
+            <div class="contact-item">
+              <div class="contact-label">Devpost</div>
+              <a href="https://devpost.com/violette_davis" target="_blank" rel="noopener noreferrer" class="project-link" style="font-weight: bold;">devpost.com/violette_davis</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Art Tab (Hidden) -->
+      <div id="art" class="tab-content" role="tabpanel">
+        <div class="section-container">
+          <div class="placeholder-text">
+            This section is under construction. Check back later to see my artistic creations!
+          </div>
+        </div>
+      </div>
+
+      <!-- Back to Home Link -->
+      <div class="back-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+
+      <!-- Stamp Marquee -->
+      <div id="stamps">
+        <marquee behavior="scroll" direction="left" scrollamount="10">
+          <img src="stickers/award1.png" alt="Award 1">
+          <img src="stickers/award2.png" alt="Award 2">
+          <img src="stickers/award3.png" alt="Award 3">
+          <img src="stickers/award4.png" alt="Award 4">
+          <img src="stickers/award5.png" alt="Award 5">
+        </marquee>
+        <div class="stamps-label">Proudly showcasing my achievements and contributions</div>
+      </div>
+    </div>
+
+    <script>
+      function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+          tabcontent[i].classList.remove("active");
+        }
+        tablinks = document.getElementsByClassName("tab-button");
+        for (i = 0; i < tablinks.length; i++) {
+          tablinks[i].classList.remove("active");
+        }
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.classList.add("active");
+      }
+    </script>
+  </body>
+</html>
